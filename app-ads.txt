@@ -1,0 +1,6 @@
+# app-ads.txt for Tarmac Jam: Bag Loop (placeholder)
+# The game currently uses only Google's test ad units, so there are no seller lines yet.
+# When real AdMob ad units are set up, replace this comment with the line AdMob shows, for example:
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Note: ad networks read app-ads.txt from the ROOT of the developer website listed in the store
+# (e.g. https://<domain>/app-ads.txt), not from a sub-folder.
